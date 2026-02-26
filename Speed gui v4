@@ -1,0 +1,27 @@
+local player = game.Players.LocalPlayer
+
+function setSpeed(speed)
+    local character = player.Character
+    if character then
+        local humanoid = character:FindFirstChild("Humanoid")
+        if humanoid then
+            humanoid.WalkSpeed = speed
+        end
+    end
+end
+
+script.Parent.Speed25.MouseButton1Click:Connect(function()
+    setSpeed(25)
+end)
+
+script.Parent.Speed50.MouseButton1Click:Connect(function()
+    setSpeed(50)
+end)
+
+script.Parent.Speed100.MouseButton1Click:Connect(function()
+    setSpeed(100)
+end)
+
+script.Parent.Reset.MouseButton1Click:Connect(function()
+    setSpeed(16)
+end)
